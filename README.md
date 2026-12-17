@@ -4,11 +4,13 @@
 
 During my internship at Mocyborg, I worked on a small walking robot controlled from a phone over Bluetooth Low Energy (BLE). My focus was testing how the STM32 firmware translated commands from the phone into physical movements.
 
+**[Download the full demonstration](https://github.com/webiw5178/STM32-Bluetooth-Robot/releases/download/v1.0/Movie.on.07.08.26.at.13.41.mov)** · 2 min 12 sec · Original MOV with sound · 199 MB
+
 [![The STM32 robot on a workbench, with its display and leg mechanisms visible](prototype.jpg)](Mocyborg-Demo.mp4)
 
 [Watch the 19-second movement test](Mocyborg-Demo.mp4)
 
-The opening shot shows the legs moving up close. At 00:07, the camera switches to a wider view so you can follow the robot as it turns. Both clips play at normal speed without audio.
+In the short demo, the opening shot shows the legs moving up close. At 00:07, the camera switches to a wider view so you can follow the robot as it turns. The short demo plays at normal speed without audio.
 
 ## How I tested the robot
 
